@@ -1,0 +1,8 @@
+﻿aspek,jumlah_ulasan,pct_dari_dataset,positif,netral,negatif,pct_positif,pct_netral,pct_negatif,net_sentiment
+Suasana & Keramaian,431,41.09,248,132,51,57.54,30.63,11.83,45.71
+Kuliner & Makanan,358,34.13,231,98,29,64.53,27.37,8.1,56.43
+Belanja & Harga,268,25.55,171,63,34,63.81,23.51,12.69,51.12
+Umum / Lainnya,232,22.12,128,94,10,55.17,40.52,4.31,50.86
+Fasilitas & Kebersihan,185,17.64,83,36,66,44.86,19.46,35.68,9.18
+Parkir & Akses,179,17.06,60,31,88,33.52,17.32,49.16,-15.64
+Pelayanan & Keamanan,101,9.63,34,8,59,33.66,7.92,58.42,-24.76

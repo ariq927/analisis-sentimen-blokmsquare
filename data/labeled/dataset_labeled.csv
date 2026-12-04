@@ -1,0 +1,362 @@
+﻿review_id,sample_type,review_text,clean_text,sentiment,catatan
+rev_0409,random,Sangat bagus dan memuaskan,bagus puas,positif,
+rev_0824,targeted,"Seperti biasa selalu ramai pengunjung, karena banyak sekali makanan yang bisa dicoba di sana",biasa selalu ramai pengunjung banyak makan coba,netral,deskriptif keramaian dan variasi makanan
+rev_0373,random,"Moving Team👍🏻Agustus, Mitsubishi
+Sate Ayam, Es Podeng & Roti ""O …",moving team agustus mitsubishi sate ayam podeng roti,positif,emoji positif pada teks asli
+rev_0098,random,Ramai,ramai,netral,observasi singkat
+rev_0628,random,Terlalu ribet untuk akses palkir,terlalu ribet akses palkir,negatif,
+rev_0575,random,Pisang ijo blok M emng the bestt😍😍🫶🏻🫶🏻🫶🏻 enak bangettt😍😍😍 waktu itu kesni ga terlalu rame jadi nya enak😍😍🫰🏻🫰🏻 …,pisang ijo emng the terbaik enak waktu kesni tidak_ramai enak,positif,
+rev_0030,random,Pasar paling populer yang saya kunjungi dua hari terakhir ini; kehidupan sehari-hari orang biasa.,pasar paling populer kunjung hari akhir hidup hari orang biasa,netral,deskriptif faktual
+rev_0274,random,"Selalu menyenangkan ke tempat ini. Beda banget tempatnya, sdh jauh lbh baik 👍👌 …",selalu senang tempat beda tempat jauh lebih baik,positif,
+rev_0738,targeted,"mantap sekarang Blok M Square..makin rameh, banyak jajanan kuliner yg enak2 di sana...anak dan istri suka kalau jalan jalan dan jajan d situ dan mesjidnya jg enak luas dan bersih...yuk yg belum kulineran d sana... jajanannya halal semua …",mantap sekarang makin ramai banyak jajan kuliner enak anak istri suka jalan jajan masjid enak luas bersih yuk belum_kuliner jajan halal semua,positif,
+rev_0427,targeted,"beli kaset piringan bb, maroon 5, taylor swift lengkap disini sama makanan murah jir tapi minus eskalatornya ada yang gk nyala kocak tapi gapapa udah bagus buat gw nyari kaset/piringan hitam jadul …",beli kaset piring maroon taylor swift lengkap makan murah jir minus eskalator tidak_nyala kocak tidak_apa bagus cari kaset piring hitam jadul,positif,campuran dominan positif
+rev_0952,random,Best kuliner & shoping,terbaik kuliner shoping,positif,
+rev_0973,random,Jossssnann Mantull,josnan mantap,positif,
+rev_0717,random,"Satpam itu menyuruhmu melakukan hal yang baik, jika kamu seorang pencuri, buat dirimu kurus.",satpam suruh laku baik orang curi diri kurus,netral,teks ambigu/terjemahan tidak jelas
+rev_1038,targeted,Kemacetan lalu lintas,macet lalu lintas,negatif,
+rev_0142,random,Mantapp..,mantap,positif,
+rev_0751,random,"Nibain bakso gepeng roxy.. baksonya daging sapinya kerasa bgt. Kuah na segar dan gurih, pelayanan na bagus oleh aisah",nibain bakso gepeng roxy bakso daging sapi rasa kuah segar gurih layan bagus aisah,positif,
+rev_0801,random,Tempat yg sangat ramai dengan berbagai opsi kuliner kekinian. Keluhan yg membuat ny kurang nyaman adalah karena terlalu ramai jadi sangat susah cari parkir mobil..,tempat ramai berbagai opsi kuliner kini keluh kurang nyaman terlalu ramai susah cari parkir mobil,negatif,campuran dominan keluhan parkir
+rev_0068,random,Ramai makanan semua ada,ramai makan semua,positif,
+rev_0348,random,Karena ada perbaikan gorong2 jalan dari Senopati arah blokM rada merayap,perbaiki gorong jalan senopati arah rada rayap,negatif,keluhan akses macet
+rev_0695,random,Heppy shoping 🥰🥰🥰 …,heppy shoping,positif,
+rev_0959,random,"tempatnya bagus, banyak kuliner. Apalagi buat photobooth banyak banget disini, salah satunya yang bernama ig labbox.booth yang bertemakan KUA",tempat bagus banyak kuliner photobooth banyak salah satu nama labbox booth tema kua,positif,
+rev_0562,random,comfy,comfy,positif,
+rev_0715,random,"Lebih rapi & bersih, banyak makanan untuk dicoba.",lebih rapi bersih banyak makan coba,positif,
+rev_0570,random,"ya ampun negara ini lagi lewat di maps, gua belum sempet komen si karena sibuk kesini mulu (asikkk) gua beberapa kali kesini dan gua jelajahin emang luas banget ye ni tempat. lebih ke tempat makannya banyak banget, pulang pulang bawa berkat …",ampun negara lewat maps belum_komen sibuk asik beberapa kali jelajahin emang luas tempat lebih tempat makan banyak pulang bawa berkat,positif,
+rev_0656,random,Kemana lagi klo ga ke blok m,tidak,positif,retoris positif
+rev_0946,random,Malam2 lewat blok M dan mampir di pujasera Blok M Square. Mall nya udh tutup tp makanan di depan nya wah banyak banget . Kalian bisa pilih sesuai keinginan yah. Rasa nya mantab,malam lewat mampir pujasera mall tutup makan depan banyak pilih sesuai rasa mantap,positif,
+rev_0502,targeted,"Aaahhh gak ekspek skrg BLOK M seru dan hidup bangeett.
+
+banyak kuliner yg enak enak. harga bervariasi lah ya …",tidak_ekspek sekarang seru hidup bangeet banyak kuliner enak harga variasi,positif,
+rev_0994,random,Sangat lucu.,lucu,positif,
+rev_0500,random,"walau panas dan rame tapi cocok banget buat hangout sama bestie, ada aja tiap minggu hal baru disini, wajib juga kalo ke blok m tuh cobain photobooth nya !!",panas ramai cocok hangout bestie tiap minggu baru wajib coba photobooth,positif,campuran dominan positif
+rev_0907,random,Seru banget bisa dateng kesini. Jadinya kepincut buat beli kacamata baru dengan harga miring. Aksesnta juga sangat mudah untuk dijangkau.,seru datang kepincut beli kacamata baru harga miring aksesnta mudah jangkau,positif,
+rev_0067,random,"Security loby Jamrud 1 kurang baik terlalu Cerewet.......
+Bawa anak kecil mau naik mobil udah di suruh cepet cepet.
+Jahat. …",satpam loby jamrud kurang baik terlalu cerewet bawa anak kecil naik mobil suruh cepat jahat,negatif,
+rev_0445,random,Membeli dascam untuk keperluan kantor,beli dascam perlu kantor,netral,faktual aktivitas belanja
+rev_1035,random,Ramai pengunjung kaum gen Z,ramai pengunjung kaum gen,netral,deskriptif pengunjung
+rev_0544,random,"Makanan enak-enak, pijitnya top, baju olahraga harga dan kualitasnya oke, ramah dikantong. Lokasi dekat terminal jd mudah kalau mau naik transportasi umum.",makan enak pijit top baju olahraga harga kualitas oke ramah kantong lokasi dekat terminal mudah naik transportasi umum,positif,
+rev_0008,targeted,"Mohon maaf sblmnyaa 🙏, tolong dong untuk BLOK M SQUARE fasilitasnyaa di tingkatin lagi kayaa AC nya ngga berasa banget di tambahin lagi dong , masa harga sewa naik tp fasilitas nyaa zonk , …",mohon maaf sebelumnya fasilitas tingkatin kaya ac tidak_rasa tambahin masa harga sewa naik fasilitas zonk,negatif,
+rev_0927,random,"Spot charging EV di lobby barat utk 2 mobil, sangat mantabs 👍👍 …",spot charging lobby barat mobil mantabs,positif,
+rev_0780,random,"kmrn nanya sama securitnya depan hokben dmn judes, jutek, ""udh lurus aja itu mentok, tinggal lurus doang jg itu mentok"" pake nada kurang enak saya pun kaget dengernya. mungkin capek mas nya tp lain kali mas jgn dilampiasin ke kerjaan klo capek tinggal resign. saya lupa foto masi ingat mukanya next saya foto",kemarin nanya securitnya depan hokben dmn judes jutek lurus mentok tinggal lurus mentok pakai nada kurang enak kaget dengernya mungkin capek mas kali mas jangan dilampiasin kerja capek tinggal resign lupa foto mas ingat muka next foto,negatif,
+rev_0501,targeted,"Banyak pilihan makanan enak dan ga cukup sekali doang kalau mau kesini. Aku udah 4x dan masih belum bisa nyobain semuanya sanking banyaknya. Selain makanan juga banyak tempat foto bagus. Minusnya cuma rame bgt, jadi mau pesan apapun pasti antre bahkan disetiap foto booth juga antre. Kadang lebih banyak habis waktu di antre doang.",banyak pilih makan enak tidak_cukup belum_coba semua sanking banyak makan banyak tempat foto bagus minus cuma ramai pesan apa antre bahkan tiap foto booth antre kadang lebih banyak habis waktu antre,positif,"campuran dominan positif, keluhan minor antre"
+rev_0359,targeted,Mall dengan kumpulan muda mudi mendominasi dengan fashion style mereka. Banyak jajajan viral. Banyak event. Masjid rooftop ada besar nyaman dan sepertinya jadwal kajian tiap hari,mall kumpul muda mud dominasi fashion style banyak jajajan viral banyak event masjid rooftop besar nyaman jadwal kajian tiap hari,positif,
+rev_0603,random,T4 kuliner dan belanca konon kabarnya ada perubahan semakin lengkap,kuliner belanca konon kabar ubah makin lengkap,positif,
+rev_0745,random,"Menu Andalannya wajib coba, perpaduan rasanya pas banget di lidah, Yuk..GrabFood sekarang yaa.",menu andal wajib coba padu rasa lidah yuk grabfood sekarang,positif,pujian/promosi kuliner
+rev_0579,random,"Toilet blok m square lt 1 sllu bau , beda dngn yng d lt UG . Sllu wangi dan setiap pengguna selesai dri toilet, lgsg d bersihkan mbaknya . Baik dan ramah CS lt UG. Lt 1 jorok",toilet sllu bau beda dngn sllu wangi selesai toilet langsung mbak baik ramah jorok,netral,campuran berimbang lt UG wangi vs lt 1 bau
+rev_0683,targeted,Rame banget becek jg...tapi okelah...,ramai becek oke,netral,campuran berimbang
+rev_0643,targeted,Lokasi strategis.. macett...rameee..,lokasi strategis macet ramai,netral,campuran berimbang strategis vs macet
+rev_0031,random,Akurat,akurat,netral,satu kata netral
+rev_0687,random,"Mall paling legendaris di Indonesia ,ada banyak yang jual makanan,buku² formal maupun tidak formal dan ada juga tempat untuk nongkrong sangat nyaman,dan satu lagi banyak anak muda yang pacaran tapi belum tentu di nikahi ya,mantep lah blok m",mall paling legendaris indonesia banyak jual makan buku formal maupun tidak_formal tempat nongkrong nyaman satu banyak anak muda pacar belum_nikah mantap,positif,
+rev_0463,targeted,Lift nya bau soalnya yg bawa tong sampah team cleaning nyatu sama lift pengunjung pdahal ada lift barang dan sudah di ingatkan beberapa kali ternyata tidak ada perubahan,lift bau soal bawa tong sampah team cleaning nyatu lift pengunjung padahal lift barang ingat beberapa kali nyata tidak_ubah,negatif,
+rev_0504,random,"Mba andini cekatan bagus dan ramah dengan penonton, next mau nonton lagi sama keluarga disini",mba andini cekat bagus ramah tonton next nonton keluarga,positif,
+rev_0808,targeted,"Mallnya bersih dan rame lagi kayak dulu, lebih bervariatif dan ada tempat makan yg murah di pujasera",mallnya bersih ramai dulu lebih variatif tempat makan murah pujasera,positif,
+rev_0375,random,"ga sopan org cuma lewat dikata lc, kan awlnya saya cm bercanda sm temen saya soal lc kan tp tbtb dia triak' lc itu toko baju dilantai 2, tlg atitude nya ya🙏🏻 …",tidak_sopan orang cuma lewat kata awlnya canda teman soal tbtb triak toko baju lantai tlg atitude,negatif,
+rev_0614,random,senang sekaliiii bisa metime di my salon servis terbaik harga terbaik pasti akan balik lagi si ke my salon di blokm sangaaaat puas dan nyaman 🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰 …,senang metime salon servis terbaik harga terbaik balik salon puas nyaman,positif,
+rev_0216,random,"Mampir ke Blok M Square langsung makan di Blokbites buat nge-chill, rasanya mantap. Selesai makan baru lanjut nyobain newspaper photobooth yang lagi hype, dan emang se-worth it itu hasilnya gemes parah. Literally a perfect date spot! 🫶✨
+
+(26/06/26) …",mampir langsung makan blokbites nge chil rasa mantap selesai makan baru lanjut coba newspaper photobooth hype emang sepadan hasil gemes parah literally bagus date spot,positif,
+rev_0991,targeted,Pengalam pertama kali ke Blok M jajal semua makanan yang enak ngga harus ikutan fomo.,alam pertama kali jajal semua makan enak tidak_ikut fomo,positif,
+rev_0024,random,"Banyak kuliner di Blok M Square, atau di jalan sekitarnya. Sering ada bazaar kuliner juga. Ramai banget.",banyak kuliner jalan sering bazaar kuliner ramai,netral,deskriptif kuliner dan keramaian
+rev_0141,random,Distrik Kuliner blok M,distrik kuliner,netral,faktual
+rev_0079,random,"Harga terjangkau untuk ukuran kota besar , makanannya enak dan banyak pilihan",harga jangkau ukur kota besar makan enak banyak pilih,positif,
+rev_0720,targeted,"Paling males kesini tuh parkirnya, berantakan dan abang parkir berseragam pun jadi abang parkir liar yang mintain duit dengan Slsebutan ""uang jaga"". Lalu fungsi masuk untuk ambil karcis parkir di awal tuh apa? Tolong manajemen blok m …",paling males parkir beranta abang parkir seragam abang parkir liar mintain duit slsebutan uang jaga lalu fungsi masuk ambil karcis parkir awal apa manajemen,negatif,
+rev_0377,random,"Best lah. Masih rame ya sih bangunan nya agak tua, perlu perawatan ulang",terbaik ramai bangun tua perlu awat ulang,positif,campuran dominan positif dengan saran perawatan
+rev_0369,random,B aja,biasa,netral,
+rev_1046,random,Tongkrongan anak jaksel yg enak dan ramai,tongkrong anak jaksel enak ramai,positif,
+rev_0838,random,jajan trus klo disini duitnya terkuras huhu,jajan terus duit kuras,netral,komentar santai banyak jajan
+rev_0479,random,"Tempat nongkrong yang enak, banyak stand makanan, minuman dan photo booth yang bagus bagus. Minusnya cuma ada di pengelolaan lahan parkir yg membuat pejalan kaki agak sulit.",tempat nongkrong enak banyak stand makan minum foto booth bagus minus cuma kelola lahan parkir pejal kaki sulit,positif,campuran dominan positif
+rev_0610,targeted,"Gak ada respon sama sekali dari pihak ini ,orang"" nya pada bodoh aman
+Anak udah nangis histeris tetap aja gak ada respon parah bukan Kecil ini luka
+Selasa 31 maret 2026
+Jam 18:40 wib",tidak_respon pihak orang bodoh aman anak nang histeris tetap tidak_respon parah bukan_kecil luka selasa maret jam wib,negatif,
+rev_0753,targeted,"kotor bgt, tempat parkir ada bengkel sama tempat jual mobil, layout nya berantakan banget, sampah dimana2, rumput tumbuh liar di trotoar.",kotor tempat parkir bengkel tempat jual mobil layout beranta sampah rumput tumbuh liar trotoar,negatif,
+rev_0237,random,"tempat jajanan banyak, ada tempat solat luas nyaman bagus",tempat jajan banyak tempat solat luas nyaman bagus,positif,
+rev_0346,targeted,"harga nya banyak yg mahal apalagi fotoboothnya,, dan jarang bisa make cash",harga banyak mahal photobooth jarang make cash,negatif,
+rev_0223,targeted,1 jam setengah ga dapet parkir,jam tengah tidak_parkir,negatif,
+rev_0128,targeted,"untuk makanan dan aesthetic tempat sangat bagus, saya sendiri cukup puas. namun yang masih jadi kendala adalah yang sangat ramai dan terkadang seperti photo booth mengantri keluar jalanan, hingga mengganggu jalanan. saya pergi ke blok m bersama teman2 saya, terimakasih!",makan aesthetic tempat bagus sendiri cukup puas kendala ramai terkadang foto booth antri keluar jalan hingga ganggu jalan pergi teman terimakasih,positif,"campuran dominan positif, eksplisit cukup puas"
+rev_0996,targeted,Untuk parkir sepeda motor nya gak nyaman,parkir sepeda motor tidak_nyaman,negatif,
+rev_0056,random,Anak muda space,anak muda space,netral,deskriptif
+rev_1033,random,"banyak yg jual makanan jg, disini berasa kek apa aja ada, lumayan bersih",banyak jual makan rasa apa lumayan bersih,positif,
+rev_0539,random,"thrift baju di sini bagus semua sihh, recommended bgt buat para alt/emo/goth <3",thrift baju bagus semua rekomendasi alt emo goth,positif,
+rev_0089,targeted,"Tolong ditertibkan parkir liar yang  masih ada di area dalam sekitar Blok M Square, masa udah bayar parkir, masih kena biaya parkir karena ada tukang parkirnya lagi diarea dalam",tertib parkir liar area masa bayar parkir kena biaya parkir tukang parkir area,negatif,
+rev_0470,random,"Cukup luas tempat nya , cukup mudah untuk mencari makanan atau buat yg suka jajan pasti cocok bgt",cukup luas tempat cukup mudah cari makan suka jajan cocok,positif,
+rev_0984,targeted,TOLONG DIBENAHIN PARKIR LIAR NYA BIKIN GA NYAMAN KESINI LAGI,dibenahin parkir liar tidak_nyaman,negatif,
+rev_0763,random,Mall ini banyak pilihan tenan dengan harga terjangkau. Tapi parkirinya lumayan susah dan space juga gak besar.. So just prefer to used public transport if you want to came here.,mall banyak pilih tenan harga jangkau parkir lumayan susah space tidak_besar just prefer used public transport you want came here,netral,campuran berimbang tenant murah vs parkir susah
+rev_0401,targeted,"Salah satu masjid terbaik di jakarta selatan
+Bersih terawat nyaman
+Dengan jadwal kajian sunnah sesuai Al-Qur'an dan Sunnah rutin n tablig akbar
+Taman surga bagi pencari Ilmu",salah satu masjid terbaik jakarta selatan bersih rawat nyaman jadwal kajian sunnah sesuai qur sunnah rutin tablig akbar taman surga cari ilmu,positif,
+rev_0467,random,Gmn bka jam brp psn ny jm brp,bka jam brp psn brp,netral,pertanyaan jam buka
+rev_0360,random,"Rame banget, better kesini weekday. Banyak banget food shop lucuk2, jd kalo kesini harus siapin perut supaya bisa cobain satu” 😂 …",ramai better weekday banyak food shop lucuk siapin perut coba satu,positif,
+rev_0594,random,Tempatnya asik,tempat asik,positif,
+rev_0941,random,"Kayaknya ga cukup sehari deh kesini, masih bingung sama pujaseranya,, aselii keder wkkwkw tapi makanannya enak enak harga terjangkau,,",tidak_cukup hari bingung pujaseranya asli keder makan enak harga jangkau,positif,
+rev_0698,random,"Mal yang sudah lama ada, sudah berkurang pengunjungnya, tenant² masih banyak, tempat parkir banyak, cari baju, kain, makanan, jajan, belanja, refreshing bisa mampir kesini.",mall lama kurang unjung tenant banyak tempat parkir banyak cari baju kain makan jajan belanja refreshing mampir,netral,deskriptif informatif
+rev_0446,random,"blok m jadi seseru dan sepenuh ini, tp dari dulu masih ajaaaaaa parkir 2x tidak ramah bintang 1. katanya udah ditertibkan",seru sepenuh dulu parkir tidak_ramah bintang kata tertib,negatif,eksplisit bintang 1 keluhan parkir 2x
+rev_0452,random,"Semuanya keren"" pelayanan asik",semua keren layan asik,positif,
+rev_0898,random,parkirannyaa,parkir,netral,teks tidak lengkap
+rev_0066,random,pelayanan nya baik dan ramah bangetttt,layan baik ramah,positif,
+rev_0189,random,"Mall di tengah kota Jakarta yg masih eksis. Terkahir lulus melewati pandemi.  Blok M Square bukan sekedar mall, melainlan telah menjadi pusat dari  segala Mall di tengah kota. Bagaimana tidak, dari kuliner,i barang pecah belah, sampai ke hal yang viral ada di mall ini",mall tengah kota jakarta eksis terkahir lulus lewat pandemi mall melainlan pusat segala mall tengah kota bagaimana tidak kuliner barang pecah belah viral mall,positif,
+rev_0795,random,saya sering bgt kesini bareng temen. tapi ga bisa dipungkiri ni tempat kotor banget di beberapa area😂 tapi makanan yg di luarnya banyak yg mantep poll …,sering bareng teman tidak_dipungkiri tempat kotor beberapa area makan luar banyak mantap,netral,campuran berimbang kotor vs makanan enak
+rev_1011,targeted,Biasa aja,biasa,netral,
+rev_0716,targeted,"Tempat sangat luas, pedagang banyak termasuk makanan dan minuman yang sangat bervariasi, barang yang dijual beraneka ragam dan banyak yang murah, tetapi sayang penjaga keamanan dan kebersihan, terutama toilet mengecewakan.",tempat luas dagang banyak masuk makan minum variasi barang jual aneka ragam banyak murah sayang jaga aman bersih utama toilet kecewa,negatif,campuran dominan keluhan kebersihan & keamanan
+rev_0244,random,Seru banget deh apa aja ada!,seru apa,positif,
+rev_0256,random,"bilangnya mah no asap rokok, tpi di lt gf ada yang jual makanan minuman trus nyediain asbak sma csnya bapak2 jdi ngerokok, ga ditegur apa2 tuhh
+payahhh",bilang asap rokok jual makan minum terus nyediain asbak csnya bapak rokok tidak_tegur apa payah,negatif,
+rev_0520,random,Toiletnya kurang bersih,toilet kurang bersih,negatif,
+rev_0251,random,"Tolong banget ini blok m perbaikin lagi sistem keamanan nya dong, banyak banget preman preman yang so so an jaga parkiran disini, tolong lah segera perbaikin keamanan ini buat kenyamanan customer yang bakal kesini, jangan sampe biarin preman preman itu yang so so an jaga in parkiran tapi ttp ada barang hilang.",perbaiki sistem aman banyak preman jaga parkir segera perbaiki aman nyaman customer bakal jangan biarin preman jaga parkir tetap barang hilang,negatif,
+rev_0331,random,"Asik bgt di basement ada yang jual buku murah bgt. Ada yang masih di segel, dan pure dri gramedia",asik basement jual buku murah segel pure gramedia,positif,
+rev_0297,random,"Cocok buat kalian yang ingin berbelanja baju/celana, karena disini tersedia banyak tenant yang menjual barang² tersebut",cocok belanja baju celana sedia banyak tenant jual barang sebut,positif,
+rev_0337,random,"Recommend buat belanja batik di UG. Harganya variatif trus kualitasnya juga bagus-bagus. Sama kalo mau belanja baju-baju modern, di sini model bajunya juga cakep-cakep",rekomendasi belanja batik harga variatif terus kualitas bagus belanja baju modern model baju cakep,positif,
+rev_0034,random,"[Kenangan 2016] Blok M Square, simbol Jakarta Selatan, dan jalan-jalan sekitarnya yang semarak ✨ Ini adalah catatan perjalanan saya menyusuri Blok M Square, sebuah landmark Jakarta Selatan, dan kawasan Jepang (distrik Melawai) yang …",kenang simbol jakarta selatan jalan semarak catat jalan susur buah landmark jakarta selatan kawasan jepang distrik melawai,positif,nostalgia positif
+rev_0061,random,Ramee... Banyak jajanan...,ramai banyak jajan,netral,deskriptif keramaian dan jajanan
+rev_0863,random,"Blok M Square jadi salah satu tempat nongkrong favorit aku di Jakarta Selatan. Suasananya hidup banget, penuh dengan berbagai pilihan kuliner dan tempat hangout yang asik. Selain itu, lokasinya strategis dan mudah dijangkau pakai …",salah satu tempat nongkrong favorit jakarta selatan suasana hidup penuh berbagai pilih kuliner tempat hangout asik lokasi strategis mudah jangkau pakai,positif,
+rev_0911,targeted,"Parkir motor di Blok M Square hanya sekitar 1 jam. Saat membayar di pintu keluar menggunakan e-money, biaya parkir dikenakan Rp10.000. Sangat mengejutkan karena waktu parkirnya tidak lama. …",parkir motor jam bayar pintu keluar money biaya parkir kena kejut waktu parkir tidak_lama,negatif,
+rev_0590,random,Banyak makanan viral tapi sayang maintenance kurang dan toilet kotor.,banyak makan viral sayang maintenance kurang toilet kotor,negatif,campuran dominan keluhan toilet kotor & maintenance
+rev_0139,targeted,"Seru banget, banyak tempat yang bisa dieksplor gabakal nyesel pergi ke sini lagi",seru banyak tempat dieksplor tidak_sesal pergi,positif,
+rev_0873,random,shoping,shoping,netral,satu kata aktivitas
+rev_0146,random,"Semuanya bagus kecuali masalah parkiran, yea kali udah bayar biaya parkiran di pintu masuk, ehh di dalamnya ada lagi tukang parkir, kocak anjir.
+Ini pihak blok M bagaimana ceritanya ada karcis parkir terus di dalam ada tukang …",semua bagus masalah parkir yea kali bayar biaya parkir pintu masuk tukang parkir kocak anjir pihak bagaimana cerita karcis parkir terus tukang,negatif,campuran dominan keluhan pungli parkir
+rev_0163,random,Tolong buatkan opsi pembayaran qrish di parkiran motor&mobil,opsi bayar qrish parkir motor mobil,netral,saran opsi pembayaran QRIS
+rev_0910,random,Rame poll,ramai,netral,observasi keramaian
+rev_0227,random,Keluar parkir aj sejam... 31 juli 2026,keluar parkir jam juli,negatif,
+rev_0302,random,Rame dan padat.,ramai padat,netral,observasi keramaian
+rev_0597,random,Terlalu ramai untuk aku,terlalu ramai,negatif,
+rev_0621,random,"Tempat berbelanja dan kulineran di jaksel, makan sambil nostalgia, banyak sekali pilihan menu disini.",tempat belanja kuliner jaksel makan nostalgia banyak pilih menu,positif,
+rev_0503,random,Makananya enak2 yah semua belanja juga bajunya bagus2 pokoknya puas deh kalo udha ke blok M pulangnya udh pasti malam banyak tempat yg mau dikunjungi recomended deh pokoknya,makan enak semua belanja baju bagus pokok puas udha pulang malam banyak tempat kunjung rekomendasi pokok,positif,
+rev_0561,targeted,Banyak jukir liar,banyak tukang parkir liar,negatif,
+rev_0611,random,Mampir ke blok m hub beli brownis mbun,mampir hub beli brownis mbun,netral,faktual aktivitas
+rev_0219,random,"kecewaa bet gw Ama layanan parkir, masa iya gw udh naro uang di elektronik card sebanyak 30rb dan harga parkir cuma 24rb awalnya. tiba tiba malah nggk bisa di bayar lalu gw coba pakai kartu satunya mau nggk mau isi lagi 30rb hasilnya sama, …",kecewa ama layan parkir masa iya naro uang elektronik card banyak harga parkir cuma awal tiba malah tidak_bayar lalu coba pakai kartu satu tidak_isi hasil,negatif,
+rev_0858,random,"Buku bekas, buku baru, majalah bekas, komik bekas di lantai basement",buku bekas buku baru majalah bekas komik bekas lantai basement,netral,informatif
+rev_0386,random,"Parkirnya diatas, salah lantai parkir siap² ngantri turun pake lift..",parkir atas salah lantai parkir siap ngantri turun pakai lift,negatif,keluhan antre lift parkir
+rev_0967,random,A nice n warm place to hangout,bagus warm place hangout,positif,
+rev_0909,random,mantap Tempat belanjanya,mantap tempat belanja,positif,
+rev_0616,random,Di masjidnya (Nurul Iman) ada kajian islam ilmiahnya,masjid nurul iman kajian islam ilmiah,netral,informatif kajian masjid
+rev_0703,random,Jalann dan makaan,jalan,netral,aktivitas
+rev_1005,random,"Selesai jogging pagi, cari cari sarapan di umkm blok M Square,.. cukup kaget juga harga harga menu yg di jual, harga lumayan lah, udah sama dengan resto resto yg pakai Ac, wifi dan tempat duduk yg nyaman, lah disini fasilitas ngak banget dehh, selesai makan pengen lgs jalan lagi.",selesai jogging pagi cari sarap umkm cukup kaget harga menu jual harga lumayan restoran pakai ac wifi tempat duduk nyaman fasilitas tidak selesai makan langsung jalan,negatif,
+rev_0196,targeted,"Nggak bakal bingung kalau nongkrong di Blok M. Mau ngopi, ngemil, makan berat, sampai cari tempat buat santai, pilihannya lengkap banget. 😆 …",tidak_bingung nongkrong ngopi ngemil makan berat cari tempat santai pilih lengkap,positif,
+rev_0324,random,baik,baik,positif,
+rev_0413,targeted,Selalu ada kajian bagus dari ustad Khalid Basalamah setiap hari rabu,selalu kajian bagus ustad khalid basalamah hari rabu,positif,
+rev_0678,random,"surga kuliner,",surga kuliner,positif,
+rev_0552,random,Rame banget area Food Festivalnya,ramai area food festival,netral,observasi keramaian
+rev_0754,random,Bnyk yang menarik,banyak tarik,positif,
+rev_0020,targeted,"Udah agak sepi bagian atasnya huhu sempet nyasar pas mau sholat, tapi banyak tenant kekinian kalo dibawah enak buat nongkrong",sepi atas sempat nyasar sholat banyak tenant kini bawah enak nongkrong,netral,campuran berimbang atas sepi vs bawah enak
+rev_0242,random,Surganya makanan apa aja ada,surga makan apa,positif,
+rev_0051,targeted,Gaada anginnnnn. Gerah,tidak_angin gerah,negatif,
+rev_0029,targeted,"✨Saya dulu kesini pas busway gratis tahun 2025 April, sampe ujung terus jalan kaki ada kompetisi batu akik dan dipamerin dah banyak batunya di depan gedung blok M pake tenda gede, Dan waktu itu kompetisi batu akik bacan dll ramai banget dan …",dulu busway gratis tahun april ujung terus jalan kaki kompetisi batu akik dipamerin banyak batu depan gedung pakai tenda gede waktu kompetisi batu akik bacan ramai,netral,cerita kunjungan faktual
+rev_0625,random,Macet dan susah dapat parkir,macet susah parkir,negatif,
+rev_0269,random,"Blok M Square menjadi salah satu pusat perbelanjaan yang menarik untuk dikunjungi, terutama bagi pencinta buku, koleksi hobi, kuliner, dan berbagai kebutuhan sehari-hari. Suasananya cukup nyaman untuk berjalan santai sambil menjelajahi …",salah satu pusat belanja tarik kunjung utama cinta buku koleksi hobi kuliner berbagai butuh hari suasana cukup nyaman jalan santai jajah,positif,
+rev_0844,random,"Tempatnya bagus, pelayanan nya ramah, baru tau tempatnya di blok m Square juga ada yeyyyyyy 😍😍 …",tempat bagus layan ramah baru tahu tempat yey,positif,
+rev_0699,targeted,Sumpek kayak dulu...puluhan tahun lalu,sumpek dulu puluh tahun lalu,negatif,
+rev_0987,random,Baru disini... Jukir liar didalam parkiran mall... Ngakak... Wkwkwk jukir dilahan parkir otomatis... #PemdaGaKerja,baru tukang parkir liar parkir mall ngakak tukang parkir otomatis pemdagakerja,negatif,sarkasme keluhan jukir liar
+rev_0935,targeted,"Kesini beli kacamata udah muter-muter belum nemu yg bagus. Abis itu ketemu di Asna optical. Kakak yg jual mantab bgt jualannya, trus asik juga🤣🤣👍 bisa dapet harga diskon juga wkwk …",beli kacamata muter belum_nemu bagus habis ketemu asna optical kakak jual mantap jual terus asik harga diskon,positif,
+rev_0728,random,ketika berlarikan cepatan di jalan😍 …,lari cepat jalan,netral,teks tidak jelas
+rev_1019,targeted,"lift untuk ke mesjib di percepat atau diakalin gitu biar ga makan waktu byk soalnya penggemar mesjid lantai atas lumayan bykk, pujasera jugaa di perbagus (saran) supaya lebih tertata lagii",lift mesjib cepat diakalin biar tidak_makan waktu banyak soal gemar masjid lantai atas lumayan banyak pujasera bagus saran lebih tata,netral,saran perbaikan lift & pujasera
+rev_0325,targeted,Diluar gedung makin ramai saja dari sore sampe malam. Cari parkir disini susahnya.,luar gedung makin ramai sore malam cari parkir susah,negatif,
+rev_0050,random,fasilitas jelek,fasilitas jelek,negatif,
+rev_0557,targeted,Mall nya bagus kesini mau ikutin kajian di Masjid Nurul Iman masjidnya ademm,mall bagus ikutin kajian masjid nurul iman masjid adem,positif,
+rev_0396,random,parah parkir motor disini ga pernah jujur 3 jam 17 k mobil aja ga segitu gilaaa,parah parkir motor tidak_jujur jam mobil tidak_segitu gila,negatif,
+rev_0026,random,Salah satu mall legendaris di Jkt dimana masih cukup ramai pengunjung hingga saat ini,salah satu mall legendaris jkt cukup ramai pengunjung hingga,netral,informatif deskriptif
+rev_1025,random,Blok M Square nya sih tidak begitu ramai tapi diluarnya yg ramai krn banyak kuliner. Tempat parkir sangat syulit disini apalagi hari sabtu,tidak_ramai luar ramai banyak kuliner tempat parkir syulit hari sabtu,negatif,keluhan parkir sangat sulit
+rev_0012,targeted,"Untuk yg di pujasera tolong bersihkan tempatnya agar kalo mkn ngga bnyak laper, makasii..",pujasera tempat makan tidak_banyak lapar terimakasih,negatif,keluhan kebersihan pujasera
+rev_0971,targeted,"Masih belum oulih seperti dahulu, tapi oklah terutama buat kulineran",belum_oulih oklah utama kuliner,netral,campuran berimbang
+rev_0723,random,untuk nyari makan si enak skrg,cari makan enak sekarang,positif,
+rev_0261,random,"Dari luar memang terlihat menarik.
+
+Jangan terlalu berharap ya, hehe.",luar memang lihat tarik jangan terlalu harap,negatif,sarkasme/kecewa halus
+rev_0231,targeted,"blok m kalau weekend mostly kegiatannya seperti ini, dan ini area mau masuk blok m square, rada serong dikit deh, nah disitu biasanya centre stage nya
+buat yang suka ramai, blok m ini lah cocok tempatnya, setiap sudut rame, banyak …",weekend mostly giat area masuk rada serong sedikit biasa centre stage suka ramai cocok tempat sudut ramai banyak,positif,
+rev_0914,random,"Tempat asik buat hangout, kulineran atau sekedar cuci mata, dan yg pastimya tempat tujuan utama di blok m square adh masjid nurul iman di lt. 7 yg biasa digunakan untk kajian",tempat asik hangout kuliner sekedar cuci mata pastimya tempat tuju utama masjid nurul iman biasa kajian,positif,
+rev_0102,targeted,"Harga telekung anak sangat mahal... sampai 225 rupiah, apakah sepadan?",harga telekung anak mahal rupiah sepadan,negatif,
+rev_0882,targeted,"Susah parkirrrr.
+
+Banyak hidden gems jajanan murah dan enak di basement.",susah parkir banyak hidden gems jajan murah enak basement,netral,campuran berimbang parkir susah vs jajan murah enak
+rev_0246,targeted,Lumayam,lumayan,netral,
+rev_0813,random,"syukurlah disini serba ada, cuman kurang colokan aja. Muter² 2 jam kaga ada tempat cas an umum",syukur serba cuma kurang colok muter jam tidak_tempat cas umum,netral,campuran serba ada vs kurang colokan
+rev_0957,random,"Lokasi belanja dan makan yg selalu ramai.
+Sarana transportasi ke daerah sini lengkap",lokasi belanja makan selalu ramai sarana transportasi daerah lengkap,positif,
+rev_0304,random,Sedia trotolan murai baru kualitas oke,sedia trotolan murai baru kualitas oke,netral,promosi/info kios
+rev_0777,targeted,"Areanyaa sangat luas dan selalu ramai. Banyak tenant makanan minuman. Tapi kebersihan dan keamanannya menurutku masih sangat kurang dan perlu lebih diperhatiin, terutama saat kondisi padat. Akan lebih nyaman kalau ada penambahan petugas keamanan di banyak sisi",area luas selalu ramai banyak tenant makan minum bersih aman turut kurang perlu lebih diperhatiin utama kondisi padat lebih nyaman tambah tugas aman banyak sisi,negatif,campuran dominan keluhan kebersihan & keamanan
+rev_0589,random,"Tempat paling serba ada, dari kulinernya, fashion marketnya sama lain2nya pokoknya lengkap deh",tempat paling serba kuliner fashion marketnya pokok lengkap,positif,
+rev_0942,random,Untuk staff nya mantap,staf mantap,positif,
+rev_0345,random,"Tidak apa-apa, di sana banyak toko dan kios murah, tapi mereka terus-menerus mengajakmu untuk membeli barang.",tidak_apa banyak toko kios murah terus ajak beli barang,netral,campuran berimbang
+rev_0207,targeted,"Belum pernah ekplore lama sih, paling mampir wc atau mampir solat aja, atau engga numpang ngadem hehe",belum_ekplore lama paling mampir toilet mampir solat tidak_numpang ngadem,netral,faktual aktivitas
+rev_0885,random,"Block M surganya makanan, cuma 1 yang ga ketemu di sini yaitu pisang madu😭😀 tapi gapapa sudah menginjakkan kaki walaupun sbentar …",block surga makan cuma tidak_ketemu pisang madu tidak_apa injak kaki walaupun sebentar,positif,
+rev_0075,targeted,Gak ada lawan!,tidak_lawan,positif,
+rev_0638,targeted,Kebersihan-nya kurang,bersih kurang,negatif,
+rev_0124,random,Lengkap kuliner dan perbelanjaannya. Harganya terjangkau,lengkap kuliner belanja harga jangkau,positif,
+rev_0983,random,"Cari yang viral viral.....?
+Kesini aja",cari viral,positif,rekomendasi
+rev_0144,random,"Tempat perbelanjaan yang besar dengan berbagai macam barang tersedia. Ada banyak makanan dan minuman, barang dll. Ada masjid di lantai atas.
+Sangat mudah untuk kesini jika menggunakan KRL lalu MRT/TJ.",tempat belanja besar berbagai macam barang sedia banyak makan minum barang masjid lantai atas mudah krl lalu mrt transjakarta,positif,
+rev_0376,random,Sangat oke untuk kulineran. Penuh sama jajanan viral.,oke kuliner penuh jajan viral,positif,
+rev_0041,targeted,sumpeek rame bgt,sumpek ramai,negatif,
+rev_0652,random,"Blok M dan segala keviralannya, rame banget sekarang sama manusia, haha. Apa aja ada disini. Kalau mau agak tenang mending melipir ke pasaraya",segala keviralannya ramai sekarang manusia apa tenang mending melipir pasaraya,netral,deskriptif/campuran ringan
+rev_0822,random,banyak dagangan komik,banyak dagang komik,netral,informatif
+rev_0466,random,"JUANSHA PARFUME
+BLOK M SQUARE
+TOP BANGET. Aromanya Elegan,Wanginya Autentik, dan Tahan Lama. Jauh2 gua pasti kesini for Shoping Parfume.",juansha parfume top aroma elegan wangi autentik tahan lama jauh for shoping parfume,positif,
+rev_0366,random,Luas tempatnya terus banyak stan yang busa dikunjungi harganya juga terjangkau dan ramee polll,luas tempat terus banyak stan busa kunjung harga jangkau ramai,positif,
+rev_0912,targeted,"jaket saya hilang, pas tanya gaada tanggapan",jaket hilang tanya tidak_tanggap,negatif,
+rev_0158,targeted,Toiletnya gak ada yang bersih,toilet tidak_bersih,negatif,
+rev_0292,targeted,Mampir jum'atan disini,mampir jum atan,netral,faktual ibadah
+rev_0757,random,"Tempat nya rame, Ayam Sambel Melawai nya enak 👍🏻 …",tempat ramai ayam sambel melawai enak,positif,
+rev_0755,targeted,Tolong lah tukang parkir liar nya buang²in nyusahin yg parkir tau nggk,tukang parkir liar buang nyusahin parkir tahu tidak,negatif,
+rev_0221,random,"Tempat paling aneh parkir ga gerak sama sekali mau keluar , petugas dan pengelolanya pada goib . Ga ada yg ngatur sampai berjam jam",tempat paling aneh parkir tidak_gerak keluar tugas kelola goib tidak_ngatur jam,negatif,
+rev_0437,targeted,"Salah satu pusat perbelanjaan yang berada pada kawasan terpadu Blok M di Jakarta Selatan.  Dulunya dikenal dengan Aldiron Plaza dan Pasar Blok M. Banyak tenan yang menyajikan beragam barang dagangan. Mulai dari kuliner, pakaian, aksesoris, …",salah satu pusat belanja kawasan padu jakarta selatan kenal aldiron plaza pasar banyak tenan saji beragam barang dagang mulai kuliner pakai aksesoris,netral,informatif ensiklopedis
+rev_0204,random,"Mall dan angkutan umum jd 1, kemana2 gampang.. Makanan disini tergolong murmer.",mall angkut umum gampang makan golong murah,positif,
+rev_0887,random,"Mall yang sistem parkirnya lambat apalagi kalo parkir atas mau keluar bisa sampai stgh jam di weekend
+Tenannya juga B banget, ketolong viral",mall sistem parkir lambat parkir atas keluar stgh jam weekend tenannya viral,negatif,
+rev_0850,random,Banyak tempt nongkrong dan makan,banyak tempt nongkrong makan,netral,informatif
+rev_0868,random,Mall Blok M ini adalah gabungan modern dan vintage dalam satu waktu,mall gabung modern vintage satu waktu,netral,deskriptif
+rev_0861,random,banyak kulineran,banyak kuliner,netral,informatif
+rev_0224,random,"Bersih nyaman aman
+Pilihan lengkap sesuai kebutuhan",bersih nyaman aman pilih lengkap sesuai butuh,positif,
+rev_0595,targeted,"Wah, ngomongin Blok M Square emang selalu bikin kangen ya! 🛍️ Tempat ini tuh salah satu yang paling legendaris di Jakarta, beneran deh. Aku inget banget dulu sering banget ke sini buat cari barang-barang unik. Mulai dari fashion sampai …",ngomongin emang selalu kangen tempat salah satu paling legendaris jakarta beneran inget dulu sering cari barang unik mulai fashion,positif,
+rev_0045,random,"Lokasinya strategis. Banyak pilihan tenant makanan,minuman, buku, emas dan lain2. Parkir cukup luas.",lokasi strategis banyak pilih tenant makan minum buku emas parkir cukup luas,positif,
+rev_0756,random,"Mudah, sederhana, nyaman",mudah sederhana nyaman,positif,
+rev_0622,random,Pusat Kuliner di Blok M,pusat kuliner,netral,informatif
+rev_0682,random,Mantap jiwa,mantap jiwa,positif,
+rev_0743,targeted,"Sangat bagus,pasti engga bakal kecewe",bagus tidak_kecewa,positif,
+rev_0573,random,Bagus...,bagus,positif,
+rev_0825,targeted,"Parkir masuk pakai karcis resmi tapi harga nya di tembak , karena bareng sama temen beda motor dan baru ngeh pas temen ngomong...huft semoga di perbaiki",parkir masuk pakai karcis resmi harga tembak bareng teman beda motor baru ngeh teman ngomong huft moga perbaiki,negatif,
+rev_0310,random,"penuh mulu, susah cari parkir",penuh susah cari parkir,negatif,
+rev_0064,random,"Suka bgt kesini i love it, pemandangan yang sangat luar biasa bagus banget buat hangout bareng keluarga, teman, ataupun pasangan....",suka pandang luar biasa bagus hangout bareng keluarga teman pasang,positif,
+rev_0194,targeted,"Klo bisa cari yg murah itu banyak banget, yg mahal jg ada, sesuaikan budget aja",cari murah banyak mahal sesuai budget,netral,informatif variasi harga
+rev_0705,random,cari makanan sekalian baju2💜 …,cari makan baju,netral,aktivitas
+rev_0110,random,lumayan enak buat strolling around blok M,lumayan enak strolling around,positif,
+rev_0100,targeted,Tolong attitude nya di jga buat yg bersihin toilet  wanita di blok m square LT.UG blok C yg bertugas malam ini jam 20.35 wib.kita customer TPI kok di tanya ketus bgt ya dan nggak sopan,attitude bersihin toilet wanita tugas malam jam wib customer tanya ketus tidak_sopan,negatif,
+rev_0496,random,Ke mesjidnya dengerin ceramah yukk,masjid dengerin ceramah yuk,netral,ajakan aktivitas masjid
+rev_0767,targeted,"ke sini pertama kali, rame banget, cuma beberapa jam aja jadi masih kurang jelajahin semuanya",pertama kali ramai cuma beberapa jam kurang jelajahin semua,netral,cerita kunjungan pertama
+rev_0968,random,"Pertama kali nyobain yang dirty piscok & butter original. Enak poll, sangat recommended",pertama kali coba kotor piscok butter original enak rekomendasi,positif,
+rev_0404,targeted,Tempat hits yang ternyata jorokkk,tempat hits nyata jorok,negatif,
+rev_0543,targeted,"Blok M selalu jadi pilihan untuk nongkrong, banyak pilihan makanan, coffee shop. Dari yang sempat terlupakan , sepi sampai akhirnya seperti sekarang ramai kembali.",selalu pilih nongkrong banyak pilih makan coffee shop sempat lupa sepi akhir sekarang ramai,positif,
+rev_0650,targeted,"hunting cd sama buku bekas di sini. tempat di basement lantai dasar. beberapa tempat rada sumpek dan agak kotor, lampu juga remang2. nah kalo nyari makan di luaran banyak banget sampe bingung.",cari buku bekas tempat basement lantai dasar beberapa tempat rada sumpek kotor lampu remang cari makan luar banyak bingung,netral,campuran berimbang basement sumpek vs banyak makan
+rev_0998,random,"Jum'at, 05/12/2025 Jam ± 17.30
+Saya salah 1 tenan di gedung Blok M Square di Lt. UG,
+Ini k 2 kalinya saya dapat perlakuan yg tidak menyenangkan dr petugas parkir …",jum jam salah tenan gedung kali laku tidak_senang tugas parkir,negatif,
+rev_0170,random,"Lumayan untuk jalan-jalan, tapi tidak ada yang istimewa (semua toko terlihat sama, baik untuk pakaian maupun makanan). Area yang bagus jika Anda berada di sekitar sana, tetapi tidak sepadan dengan perjalanan jika Anda tinggal jauh.",lumayan jalan tidak_istimewa semua toko lihat baik pakai maupun makan area bagus tidak_sepadan jalan tinggal jauh,netral,campuran biasa saja
+rev_0218,targeted,"Keamanan nya kurang, udah parkir di parkiran gedung juga gak aman guys, hati-hati ya, terus security nya juga sama kurang sigap, bintang 1😭🙏🏻mau laporan ajah nunggu security nya lama banget😭 …",aman kurang parkir gedung tidak_aman guys hati terus satpam kurang sigap bintang lapor nunggu satpam lama,negatif,
+rev_0088,random,tempatnya bagus,tempat bagus,positif,
+rev_0966,random,Tempat yang sangat luas untuk bertemu orang banyak,tempat luas temu orang banyak,positif,
+rev_0215,random,"parkiran ga aman, helm ilang",parkir tidak_aman helm ilang,negatif,
+rev_0318,random,versi murahnya dari blok m plaza. tempatnya luas.,versi murah plaza tempat luas,positif,
+rev_0469,targeted,Gedung parkir dipakai tidak optimal. Lantai atas dipakai jualan,gedung parkir pakai tidak_optimal lantai atas pakai jual,negatif,
+rev_0553,random,"TOLONG DONG TOILETNYA DIPERBAIKI SEMUA, BANYAK MANUSIA DATANG KEBUTUHAN TOILET MENINGKAT, YANG BERSIH & BAIK FUNGSI TOILETNYA GITU LHO..",toilet perbaiki semua banyak manusia datang butuh toilet tingkat bersih baik fungsi toilet,negatif,
+rev_0566,random,Terlalu padat,terlalu padat,negatif,
+rev_0793,random,"Area parkir semrawut klo weekend, ga rekomen dateng pas weekend",area parkir semrawut weekend tidak_rekomendasi datang weekend,negatif,
+rev_0390,targeted,padat .kumuh .banyak Pedangang tidak tertata .,padat kumuh banyak pedangang tidak_tata,negatif,
+rev_0961,targeted,"Ramai
+Parkirnya saja mengganggu sudah bayar pas didalam bayar lagi 🤦 …",ramai parkir ganggu bayar,negatif,
+rev_0465,random,Kesini kulineran akhir pekan,kuliner akhir pekan,netral,faktual aktivitas
+rev_0072,targeted,"Tolong untuk pihak manajemen Blok M Square, untuk mushola yang ada di basement /parkir motor agar ditingkatkan lagi kebersihannya dan AC serta kipas angin nya yang tidak berfungsi dengan baik. Sekarang ini blok m square sudah ramai …",pihak manajemen mushola basement parkir motor tingkat bersih ac kipas angin tidak_fungsi baik sekarang ramai,negatif,
+rev_0974,random,"GOKSSSS sih menurut gua,suka banget sama ayam jumbonya kebangetannn JUMBOOOO💫 …",goks suka ayam jumbo,positif,
+rev_1031,targeted,"Sumpah kalau gak mau bayar parkir dua kali, parkir aja di dalam gedung. Sepi kok gak terlalu ramai pas weekend",sumpah tidak_bayar parkir kali parkir gedung sepi tidak_ramai weekend,netral,tips parkir
+rev_0273,random,Sangat ramai di akhir pekan,ramai akhir pekan,netral,observasi keramaian
+rev_0108,targeted,Nyaman dan khusyuk sholat di sini,nyaman khusyuk sholat,positif,
+rev_0662,random,Nemu tempat jual telor ayam cemani blasteran,nemu tempat jual telor ayam cemani blaster,netral,faktual
+rev_1044,random,Pusat belanja santai sambil kulineran,pusat belanja santai kuliner,positif,
+rev_0718,random,Banyak copet!!!,banyak copet,negatif,
+rev_0891,targeted,"Sering kesasar kalo lewat sini jadi wajib pakai maps wkwk
+So far bagus tempatnya buat hunting makanan dan spot foto",sering kesasar lewat wajib pakai maps far bagus tempat cari makan spot foto,positif,
+rev_0495,random,Masjid diatas Mall Terbesar dan Nyaman.,masjid atas mall besar nyaman,positif,
+rev_0038,targeted,"Jaman sekarang kenapa makin jadi banyak Pungli (Tukang Parkir dimana"" sampe ada di Area Basement Bawah Blok M Square) Si !!!!!! …",jaman sekarang makin banyak pungli tukang parkir area basement bawah,negatif,
+rev_0312,targeted,"Jangan lupa mampir ke ""Bebek Goreng Botax"" di blok M square.
+
+Pertama kali beli bebek gorengnya sedap banget. …",jangan lupa mampir bebek goreng botax pertama kali beli bebek goreng sedap,positif,
+rev_0322,random,"Blok M Square saat ini menjadi tempat favorit untuk dikunjungi. Pengunjungnya dari berbagai lapisan masyarakat dan usia. Di kawasan ini bisa ditemui beragam kuliner, kafe, restoran, street food bisa jadi pilihan. Bermacam kebutuhan, …",tempat favorit kunjung unjung berbagai lapis masyarakat usia kawasan temu beragam kuliner kafe restoran street food pilih macam butuh,positif,
+rev_0419,random,"Tempat belanja di tengah Blok M. Tidak sempat balnaja produk, hanya menikmati kuliner di sekitarnya",tempat belanja tengah tidak_balnaja produk nikmat kuliner,netral,faktual
+rev_0686,random,lumayan lengkap,lumayan lengkap,positif,
+rev_0301,random,Menu makanan buanyakkkk,menu makan banyak,positif,
+rev_0264,targeted,"Min saya driver gojek kmaren saya dapat orderan gosend ambil barangnya di blok B terus saya udah bayar parkir di depan pas di dalam di mintain uang parkir lagi.... tolong lah ditertibkan parkir liar di dalam bisa bayar parkir 2 kali, kalau …",min driver gojek kemarin order gosend ambil barang terus bayar parkir depan mintain uang parkir tertib parkir liar bayar parkir kali,negatif,
+rev_0819,random,Bagus. Streetfood tersebar dimana mana. Makanan enak. Mall bersih,bagus streetfood sebar mana makan enak mall bersih,positif,
+rev_0115,targeted,"cinta banget sama blokm 💗 mari tamatkan semua jajanan disini 🔥 akses transum gampang, harga standar, rame? gausa ditanya, luas? iye berasa tawaf haha. sebulan sekali selalu ada agenda wajib kesini 🫰🏻 …",cinta tamat semua jajan akses transum gampang harga standar ramai tidak_tanya luas iye rasa tawaf bulan selalu agenda wajib,positif,
+rev_0179,random,"rame dan banyak banget varian makanan nya
+cuman kumuh bgt",ramai banyak varian makan cuma kumuh,negatif,campuran dominan keluhan kumuh
+rev_0988,random,Walaupun rame tpi bersih,walaupun ramai bersih,positif,
+rev_0460,targeted,"vibenya luar biasa, masih seperti dulu pada masa-masa sekolah",vibenya luar biasa dulu masa sekolah,positif,
+rev_0605,random,"Aksesnya mudah, bisa naik transmum. Ramai, bersih, banyak kios, ada bioskop juga. Kasih bintang 4 krn harga di kios2 luar lumayan mahal, mending yg di dlm mall-nya. Juga Krn pernah kesasar pas pulang, malah muter2 di dlm bingung arah keluarnya ke mana",akses mudah naik transmum ramai bersih banyak kios bioskop kasih bintang harga kios luar lumayan mahal mending mall pernah kesasar pulang malah muter bingung arah keluar mana,positif,bintang 4 dominan positif
+rev_0384,random,Terbaik!! Semuanya enak dan banyak pilihannya.,terbaik semua enak banyak pilih,positif,
+rev_0077,random,Penuh banyak cerita 🫶🏻 …,penuh banyak cerita,positif,
+rev_0440,random,"Pusat jajanan viral nih sekarang blok M, sampe bingung mau jajan yang mana. Keren sekarang Blok M.",pusat jajan viral sekarang bingung jajan mana keren sekarang,positif,
+rev_0060,random,"Tempat nongki nya anak muda, dibanding blok M Square blok M hub sepertinya lebih rame yaa karna mungkin lebih trendi dan viral-viral makanan nya tapi blok M square juga enak kok makanan nyaa",tempat nongkrong anak muda banding hub lebih ramai mungkin lebih trendi viral makan enak makan,positif,
+rev_0217,targeted,"Kecewa banget sama petugas parkir dan security mall nya!
+Pada tanggal 29 juli 2026 jam 14.15 - 17.30 saya kehilangan helm RSV hitam glosi pemberian ibu saya pdahal posisi motor saya menghadap CCTV parkiran gedung LT 1 …",kecewa tugas parkir satpam mall tanggal juli jam hilang helm rsv hitam glosi beri ibu padahal posisi motor hadap cctv parkir gedung,negatif,
+rev_0547,random,Cari musholla mesti muter2 eskalator krn kalo naik lift kelamaan.,cari musholla mesti muter eskalator naik lift lama,negatif,
+rev_0999,targeted,"Sangat variatif, berbagai jenis makanan, produk dan event. Termasuk acara agamis muslim dan kristen, contoh bagus toleransi antaragama di satu tempat. Hiburan hiburan dan restoran, semua lengkap dan tidak mahal. Ramai dan dekat dengan Gramedia, Family Mart, restoran2 jepang dll. Bisa ketemu semua di lokasi.",variatif berbagai jenis makan produk event masuk acara agam muslim kristen contoh bagus toleransi antaragama satu tempat hibur restoran semua lengkap tidak_mahal ramai dekat gramedia family mart restoran jepang ketemu semua lokasi,positif,
+rev_0357,targeted,Lewat saja.....,lewat,netral,
+rev_1043,random,Tambahkan lagi...,tambah,netral,
+rev_0379,random,"Rame beud, lagi ada kuliner vital. Yuk gas.",ramai beud kuliner vital yuk gas,positif,
+rev_0071,random,Banyak anak muda setempat,banyak anak muda tempat,netral,deskriptif
+rev_0690,targeted,"Susah mencari parkir. Di dalam kawasan blok M square juga ada tukang parkir liar yang so galak, bego dan gak ngasih solusi.",susah cari parkir kawasan tukang parkir liar galak bego tidak_ngasih solusi,negatif,
+rev_0802,targeted,"Didik tukang parkir nya dong, ga diajarin sopan santun",didik tukang parkir tidak_diajarin sopan santun,negatif,
+rev_0308,random,belanja dan tempat ternyaman,belanja tempat nyaman,positif,
+rev_0356,random,"Pujasera nya, makanan sekitarnya, enak banget",pujasera makan enak,positif,
+rev_0438,targeted,berantakan ga teratur,beranta tidak_atur,negatif,
+rev_0120,targeted,"Pertama kali gw kesini nggak expect kalau blok m bakal segede gini, kayak nya semua nya ada di blok m. Dari baju, sepatu, tas, dll semuanya tergolong murah, harusnya gw dari dulu kesini...",pertama kali tidak_expect bakal gede semua baju sepatu tas semua golong murah dulu,positif,
+rev_0035,targeted,"Makin kesini blok M Square gjlss , di bilng mall bukan di blng pasar bisa jdi iya ,,, sering bngt main ke blok M Square tapi selalu dapet hal yg gaenak ntah itu AC MATI / GK DINGIN +TIAP TOILET  NYA KOTORR JOROKK BAUU BNYK KECOAA KECILL …",makin tidak_jelas bilang mall bukan_bilang pasar iya sering main selalu tidak_enak ntah ac mati tidak_dingin tiap toilet kotor jorok bau banyak kecoa kecil,negatif,
+rev_1027,random,Pengelola harus banyak renovasi . Agar tidak pengunjung lebih nyaman .,kelola banyak renovasi tidak_pengunjung lebih nyaman,negatif,
+rev_0860,random,Pilihan frame sangat banyak. Mba²nya juga informatif,pilih frame banyak mba informatif,positif,
+rev_0644,random,"Salah satu pusat perbelanjaan dan tempat nongki juga. Banyak tenan dan tempatnya cukup luas ada toko jam, perhiasan, baju, makanan dll",salah satu pusat belanja tempat nongkrong banyak tenan tempat cukup luas toko jam hias baju makan,netral,informatif daftar tenant
+rev_0609,random,Beberapa ruko Sudah tutup. Pindah/ gulung tikar.,beberapa ruko tutup pindah gulung tikar,netral,observasi faktual ruko tutup
+rev_0830,random,"Hiruk pikuk kota dan kehidupan, cobalah engkau mampir ke tempat antik ini. Khusus berkunjung ke taman literasi. Membaca selembar buku yang disediakan secara gratis, dan tidak ada asap rokok di sana",hiruk pikuk kota hidup coba engkau mampir tempat antik khusus kunjung taman literasi baca lembar buku sedia gratis tidak_asap rokok,positif,
+rev_0657,targeted,"tolong dong,yang di besmentt atasnya di tutup,udah ma banyak asep tikus kecoaa,
+mohon koreksi lagi pegawai2nya ke cs jadi tidak nyaman",besment atas tutup banyak asep tikus kecoa mohon koreksi pegawai tidak_nyaman,negatif,
+rev_0540,random,"BLOK M SERU BANGETT, banyak banget tempat yang lucu imut gemess untuk nongkrong oke bangt, dan bertemu banyak sekali teman temannn disinii gumusss‼️😻😻 …",seru banyak tempat lucu imut gemes nongkrong oke temu banyak teman gumus,positif,
+rev_0572,random,"Sorry bgt gue kasih rating dua di sini khusus buat indomaret yang ada di lantai 5, gue udah nyari indomaret yang di lantai 5 di gmaps tapi ga tersedia, jadi izin rating di sini aja ya. Jadi bulan kemarin gue mau isi saldo di indomaret itu, …",sorry kasih rating khusus indomaret lantai cari indomaret lantai gmaps tidak_sedia izin rating bulan kemarin isi saldo indomaret,negatif,eksplisit rating 2
+rev_0546,random,kaka dimana alamat nya,kaka alamat,netral,pertanyaan alamat
+rev_0535,random,"Lokasi strategis, selalu ramai, nyaman, banyak mode transportasi terhubung kesini.",lokasi strategis selalu ramai nyaman banyak mode transportasi hubung,positif,
+rev_0173,random,enak bangetttt,enak,positif,
+rev_0311,random,rameeeeeeee,ramai,netral,observasi keramaian
+rev_0317,random,"ET KENAPA AC NYA SELALU MATI DI JAM 8 SIH, ORANG MASIH BANYAK JADI PANASS",ac selalu mati jam orang banyak panas,negatif,
+rev_0773,targeted,bogor -blok m makin dket skrang warga bogor wajib cobain naik tj ke blok m lumayan cepat dan murah merian,bogor makin dket skrang warga bogor wajib coba naik transjakarta lumayan cepat murah meri,positif,
+rev_0742,random,Mall nya oke ... Parkiran nya parah .. masa helm kok hilang Dan tidak ada tanggung jawabnya 🤦🏻‍♀️🤦🏻‍♀️ …,mall oke parkir parah masa helm hilang tidak_tanggung jawab,negatif,keluhan dominan helm hilang
+rev_0848,random,"Legendary mall, sudah banyak perubahan yang lebih baik",legendary mall banyak ubah lebih baik,positif,
+rev_0924,targeted,"Mall nya bagus banget.. Cuman sayangnya kalo mau mencari maenan buat anak minim pilihan... Adanya tempat kuliner, fashion dan buku aja disini. Sama satu lagi disini banyak tempat foto box..",mall bagus cuma sayang cari maenan anak minim pilih tempat kuliner fashion buku satu banyak tempat foto box,positif,campuran dominan positif
+rev_0052,targeted,"Bagus, udah mulai rame toko2 nya.. Namun untuk area2 pinggir atau belakang masih sama sepi..",bagus mulai ramai toko area pinggir belakang sepi,netral,campuran berimbang
+rev_0602,random,"masa udh dapet karcis dari luar, didlm bayar lagi ada penagihan parkir seperti pungli. harus dilaporin nih yg begini.",masa karcis luar didlm bayar tagih parkir pungli dilaporin,negatif,
+rev_0090,random,"Tempat istirahat sejenak darri hiruk pikuk dunia, ada di lantai paling atas, Masjid NurulIman",tempat istirahat jenak hiruk pikuk dunia lantai paling atas masjid nuruliman,positif,
+rev_0464,targeted,"Ampun deh udah lebih dari 3 kali kesini namun kalo parkir mobil dibawah pasti pada ditutup sama safety cone, kalo mau parkir disitu harus ngasih ""uang tips"" baru dibuka safety cone nya, bahkan parkiran yg di gedung lantai 1 & 2 pun sama …",ampun lebih kali parkir mobil bawah tutup safety cone parkir ngasih uang tips baru buka safety cone bahkan parkir gedung lantai,negatif,
+rev_0461,random,Oke banget,oke,positif,
+rev_0153,targeted,Kajian di lantai paling atas,kajian lantai paling atas,netral,informatif
+rev_0283,random,asikk gaes minim toilet aja sii,asik gaes minim toilet,positif,campuran dominan positif
+rev_0489,targeted,"Tempat hang out anak muda, ramai banget waktu weekend, susah dapat parkiran. Banyak makanan enak terjangkau dari makanan mall sampai kaki lima dengan harga variatif.",tempat hang out anak muda ramai waktu weekend susah parkir banyak makan enak jangkau makan mall kaki lima harga variatif,netral,campuran berimbang parkir susah vs makanan enak
+rev_0225,targeted,"Saya kecewa karena Blok Square tidak menyediakan parkir sepeda ....dulu ada di selatan tapi dibongkar entah kemana dipake even² makanan.
+PAYAH JUGA YA PENGELOLANYA",kecewa tidak_sedia parkir sepeda dulu selatan bongkar entah dipake even makan payah kelola,negatif,
+rev_0646,random,tiap har kerjai :),tiap har kerja,netral,aktivitas kerja
+rev_0772,random,nggak usah masang portal parkir kalo nggak bisa ngatasin pungli yang di dalem,tidak_masang portal parkir tidak_ngatasin pungli,negatif,
+rev_0371,random,"Mal kesayangan keluarga. Tempat cuci mata, nongkrong n ngemil hampir tiap minggu. Parkiran mobil susah dapet kalo weekend 🤣 …",mall sayang keluarga tempat cuci mata nongkrong ngemil hampir tiap minggu parkir mobil susah weekend,positif,dominan positif mal kesayangan
+rev_0254,random,seru,seru,positif,
+rev_0879,targeted,Parkirannya rebutan.... Banyak orang yg berkunjung....  AC ruangan ga ada rasanya....,parkir rebut banyak orang kunjung ac ruang tidak_rasa,negatif,
+rev_0435,random,"jalan ke Blok M ternyata seseru itu 😭✨
+ramai, banyak jajanan, banyak tempat lucu, tapi suasananya tetap nyaman buat dinikmati pelan-pelan. …",jalan nyata seru ramai banyak jajan banyak tempat lucu suasana tetap nyaman nikmat pelan,positif,
+rev_0648,random,BLOK M SQUATRE mantaaap..,squatre mantap,positif,
+rev_0203,random,Asik,asik,positif,
+rev_0011,random,Cocok untuk anak muda dan turis tempat rame banyak makanan,cocok anak muda turis tempat ramai banyak makan,positif,
+rev_0933,targeted,Apa yg ga ada di negara blok m,apa tidak_negara,positif,retoris positif
+rev_0560,targeted,Ramai dan padat. Sulit mencari tempat parkir.,ramai padat sulit cari tempat parkir,negatif,
+rev_0335,random,"Tidak bnyk perubahan hanya tenant fashion diganti dgn kuliner bawah tanah, cukup santai ditgl tua tp tp padat pengunjung di tgl muda 😁 …",tidak_banyak ubah tenant fashion ganti kuliner bawah tanah cukup santai ditgl tua padat pengunjung tgl muda,netral,observasi berimbang
+rev_0113,random,Banyak opsi makanan dan minuman enak. Cocok untuk tempat nongkrong. Suasananya perpaduan antara era jadul dan modern.,banyak opsi makan minum enak cocok tempat nongkrong suasana padu era jadul modern,positif,
+rev_0894,targeted,Sudah lama tidak kesini ternyata sekarang ramai sekali yang jualan makanan..,lama tidak_nyata sekarang ramai jual makan,netral,observasi
+rev_0290,random,"Sudah mulai banyak pilihan makanan2 enaknya jadi rame gitu, tapi bagian buat beli buku2 bekas dan baju2 murahnya juga masih ada.
+Apalagi di depannya suka ada event food bazaar gt kan ya… …",mulai banyak pilih makan enak ramai beli buku bekas baju murah depan suka event food bazaar,positif,
+rev_0248,targeted,Kayanya ga bakal ada yg gatau kalo blok M emg tempatnya org kulineran deh 😍 …,kaya tidak_bakal tidak_tahu emang tempat orang kuliner,positif,
+rev_0806,targeted,Mal terjorok dan tidak ramah parkir,mall jorok tidak_ramah parkir,negatif,
+rev_1047,random,Datang kesini bukan untuk belanja tapi untuk masjid nurul iman. Tempat terbaik untuk belajar Islam dan manhaj salaf. Alhamdulillah MasyaAllah watabarakallah,datang bukan_belanja masjid nurul iman tempat terbaik ajar islam manhaj salaf alhamdulillah masyaallah watabarakallah,positif,
+rev_0073,random,Joss,jos,positif,
+rev_0392,random,Event jun 11 2026,event jun,netral,info event
+rev_0918,random,"Terjemahkan kata ""tidak berbahaya"" dan ""bermanfaat"" ke dalam bahasa Rusia.",terjemah kata tidak_bahaya manfaat bahasa rusia,netral,teks off-topic
+rev_0306,random,Anda bisa membeli hampir apa saja di sini!,beli hampir apa,positif,
+rev_0554,random,"Tempatnya enak buat nongkrong sama ngobrol-ngobrol. Banyak makanan yang enak-enak juga. Cuman kalo lagi banyak orang kadang ngantri. Parkirnya juga enak sih kalo diluar, cuman kalo diluar kalo hujan basah.",tempat enak nongkrong ngobrol banyak makan enak cuma banyak orang kadang ngantri parkir enak luar cuma luar hujan basah,positif,campuran dominan positif
+rev_0267,random,"Area ini merupakan perpaduan antara kafe dan restoran, tetapi biasanya ramai pada hari libur dan akhir pekan.",area padu kafe restoran biasa ramai hari libur akhir pekan,netral,deskriptif
+rev_0372,targeted,"Tolong dong itu parkiran mobil masa buat motor, udh gitu 1 lot mobil buat 1 motor gk beres nih kang parkirnya, tolong lah di benahi lgi pada ngawur parkirnya, saya nanya jawabn petugas parkirnya motornya belom pada dateng lah kocak itu renggang banget woi",parkir mobil masa motor lot mobil motor tidak_beres kang parkir benah ngawur parkir nanya jawabn tugas parkir motor belum_datang kocak renggang,negatif,
+rev_0899,random,"mau complain & mnta pertanggungjawaban, kmrn pas tahun baru adik saya kehilangan helm yg bs dibilang harganya lumayan mahal, padahal parkir motornya bkn di parkiran liar alias di tempat parkir plaza blok m pas komplen pihak dari security …",complain mnta pertanggungjawaban kemarin tahun baru adik hilang helm bilang harga lumayan mahal padahal parkir motor bukan_parkir liar alias tempat parkir plaza komplen pihak satpam,negatif,
+rev_0735,random,"Kuleranan di blok M Square ramai dan padat, banyak pilihan dsn harga wajarlah",kuleranan ramai padat banyak pilih dsn harga wajar,positif,
+rev_0040,random,"SALES APA LANYARD MERAH,GANGGU GAK SOPAN NAWARIN KOK MANGGIL NYA GAK SOPAN HEY HEY WIKWIW WIKWIW, GUA DOAIN GAK TARGET LU SAMPE RESIGN",sales apa lanyard merah ganggu tidak_sopan nawarin manggil tidak_sopan hey wikwiw doain tidak_target resign,negatif,
+rev_0980,random,Rekomended buat belanja dengan pilihan yang beragam,rekomendasi belanja pilih beragam,positif,
+rev_0529,targeted,"Tolong urus sistem parkiran.
+Jangan biasakan parkir bayar 2x
+Bayar parkir sistem + parkir liar. …",urus sistem parkir jangan biasa parkir bayar parkir sistem parkir liar,negatif,
+rev_0319,random,"Masih ramai seperti biasanya, untuk foodcourt di lt. 4, tenant² lainnya di bawahnya. Suasanan sangat ramai, bahkan koridornya penuh sesak, terutama di Lt. G, tapi masih nyaman. Banyak kulinernya & hati² bila parkir di sini, sbb dari pintu …",ramai biasa foodcourt tenant bawah suasana ramai bahkan koridor penuh sesak utama nyaman banyak kuliner hati bila parkir pintu,netral,campuran berimbang ramai/nyaman vs sesak/parkir

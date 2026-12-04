@@ -1,4 +1,7 @@
-﻿cluster,jumlah_ulasan
-0,789
-1,248
-2,39
+﻿cluster,cluster_aspek,jumlah_ulasan
+-1,Umum / Ulasan Singkat,308
+0,Suasana & Keramaian / Kuliner & Makanan,98
+1,Kuliner & Makanan / Fasilitas & Kebersihan,375
+2,Parkir & Akses,88
+3,Kuliner & Makanan / Suasana & Keramaian,110
+4,Belanja & Harga,70
